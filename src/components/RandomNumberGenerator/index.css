@@ -1,0 +1,79 @@
+/* Write your CSS here */
+.app-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url('https://assets.ccbp.in/frontend/react-js/random-no-generator-bg.png');
+    background-size: cover;
+    height:100vh;
+    padding: 10px;
+}
+
+.app-card {
+     box-shadow: 0px 4px 16px 0px #bfbfbf;
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding:20px;
+    border-radius: 20px;
+}
+@media screen and (min-width: 768px) {
+    .app-card {
+        padding: 30px;
+    }
+}
+
+.app-heading {
+    color: #0b69ff;
+    font-size: 32px;
+    font-family: "roboto";
+    font-weight: 700;
+    
+
+@media screen and (min-width: 768px) {
+    .app-heading {
+        font-size: 64px;
+    }
+}
+.app-description {
+    color: #333333;
+    font-size: 16px;
+    font-family: "roboto";
+    font-weight: 400;
+    text-align: center;
+}
+@media screen and (min-width: 768px) {
+    .app-description {
+        font-size: 18px;
+    }
+}
+.button {
+    background-color: #0b69ff;
+    font-size: 14px;
+    font-family: "roboto";
+    font-weight: 500;
+    color: #ffffff;
+    height: 40px;
+    width: 120px;
+    border-radius: 8px;
+    border-width: 0px;
+}
+@media screen and (min-width: 768px) {
+    .button {
+        font-size: 16;
+    }
+}
+
+.number-value {
+    color: #0b69ff;
+    font-size: 32px;
+    font-family: "roboto";
+    font-weight: 700;
+}
+@media screen and (min-width: 768px) {
+    .number-value {
+        font-size: 64px;
+    }
+}
